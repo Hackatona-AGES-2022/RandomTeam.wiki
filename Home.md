@@ -8,7 +8,7 @@
 Este projeto foi desenvolvido para a Hackatona de Engenharia de Software AGES 2022 e busca o desenvolvimento de uma plataforma de integração entre estudantes do ensino básico e do ensino superior por meio de oportunidades de tutoria.
 
 
-#Time
+# Time
 * [Henrique Mrás](https://github.com/henriqueemras) - Capitão
 * [Leonardo Vargas Soares](https://github.com/LeonardoVargasSoares) - Frontend Developer
 * [Felipe Elsner Silva](https://github.com/Elsner2002) - Backend Developer
