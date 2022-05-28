@@ -5,7 +5,7 @@
 
 # Definição do Projeto
 
-Este projeto foi desenvolvido para a Hackatona de Engenharia de Software AGES 2022 e busca o desenvolvimento de uma plataforma de integração entre estudantes do ensino básico e do ensino superior por meio de oportunidades de mentoria, onde os alunos de ensino superior disponibilizam aulas para os alunos de ensino básico de uma maneira gratuita.
+Este projeto foi desenvolvido para a Hackatona de Engenharia de Software AGES 2022 e busca o desenvolvimento de uma plataforma de integração entre estudantes do ensino básico e do ensino superior por meio de oportunidades de mentoria, onde os alunos de ensino superior disponibilizam aulas para os alunos de ensino básico de uma maneira fácil, organizada e gratuita.
 
 
 # Time
