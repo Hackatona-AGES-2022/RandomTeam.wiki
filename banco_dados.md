@@ -1,6 +1,6 @@
 # Banco de dados
 
-# Formato
+## Formato
 
 O banco de dados da nossa aplicação foi criada na plataforma MongoDB e tem duas principais funcionalidades:
 
