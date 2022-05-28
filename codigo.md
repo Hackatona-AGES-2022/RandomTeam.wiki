@@ -1,8 +1,0 @@
-# Código
-
-# Métodos 
-
-
-
-# Comandos Básicos 
-
