@@ -9,9 +9,9 @@ Este projeto foi desenvolvido para a Hackatona de Engenharia de Software AGES 20
 
 
 #Time
-* [Henrique Mrás](https://github.com/henriqueemras)-Capitão
-* [Leonardo Vargas Soares](https://github.com/LeonardoVargasSoares)
-* [Felipe Elsner Silva](https://github.com/Elsner2002)
-* [Bernardo Barzotto Zomer](https://github.com/Bernardozomer)
-* [Edson Ricardo Costa](https://github.com/ercosta1993)
-* [Gustavo Melo](https://github.com/gugs123)
+* [Henrique Mrás](https://github.com/henriqueemras) - Capitão
+* [Leonardo Vargas Soares](https://github.com/LeonardoVargasSoares) - Frontend Developer
+* [Felipe Elsner Silva](https://github.com/Elsner2002) - Backend Developer
+* [Bernardo Barzotto Zomer](https://github.com/Bernardozomer) - Backend Developer
+* [Edson Ricardo Costa](https://github.com/ercosta1993) - Backend Developer
+* [Gustavo Melo](https://github.com/gugs123) - Frontend Developer
