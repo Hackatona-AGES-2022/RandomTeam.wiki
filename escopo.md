@@ -10,4 +10,4 @@ Esta seção é dedicada a apresentar o escopo do projeto e os documentos refere
 
 ## Cronograma
 
-(Trello)[https://trello.com/b/0a6uVbBy/random-team]
+[Trello](https://trello.com/b/0a6uVbBy/random-team)
